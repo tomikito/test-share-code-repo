@@ -1,4 +1,4 @@
-# Agent Guidelines
+# Git Guidelines
 
 Rules for AI agents working in any repository that imports this file. Guidance specific to one repository belongs in that repository's own `CLAUDE.md`, below the import line.
 
