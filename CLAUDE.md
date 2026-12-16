@@ -2,6 +2,7 @@
 
 Rules for AI agents working in any repository that imports this file. Guidance specific to one repository belongs in that repository's own `CLAUDE.md`, below the import line.
 
+
 ## Branching, commits and pull requests
 
 All work is tied to a Jira ticket from the **OCS** or **IGP** project. The ticket key (e.g. `OCS-123` or `IGP-123`) must appear in the branch name, every commit message and the PR title.
